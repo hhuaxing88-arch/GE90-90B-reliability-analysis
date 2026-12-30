@@ -43,7 +43,10 @@ Corrective Maintenance (CM) = $30 Million
 | Mean Time to Failure (MTTF) | 205.11 cycles |
 | 95% Confidence Interval for β | 3.84–5.06 |
 | 95% Confidence Interval for η | 214.64–235.92 cycles |
+### Weibull Probability Plot
+![Weibull Probability Plot](Weibull.png)
 With a Weibull Shape Parameter of 4.41 there is an increasing failure rate which is indicative of progressive degradation and wear-out.
+
 
 ### Maintenance Cost Optimization
 | Optimization Metric | Calculated Value |
@@ -52,8 +55,12 @@ With a Weibull Shape Parameter of 4.41 there is an increasing failure rate which
 | Corrective Maintenance Cost | $30,000,000 |
 | Optimal Replacement Interval | 140.95 cycles |
 | Minimum Expected Cost per Cycle | $83,537.50 |
-Under these assumptions and good as new replacement model, 141 operational cycles is the best time to service the jet engines that yields the lowest cost. When comparing these two results, instead of running the engine to failure strategy, early maintenance reduce the expected cost per cycle by 42.9%.
+### Optimal Replacement Interval
+![Optimal Replacement Interval](optimal_replacement_time.png)
+### Maintenance Cost Sensitivity
+![Maintenance Cost Sensitivity](maintenance_cost_sensitivity.png)
 
+Under these assumptions and good as new replacement model, 141 operational cycles is the best time to service the jet engines that yields the lowest cost. When comparing these two results, instead of running the engine to failure strategy, early maintenance reduce the expected cost per cycle by 42.9%.
 Final Verdict: The Weibull analysis shows an increase in the failure rate due to engine deterioration. Maintenance optimisation shows how statistical reliability models can assist in the area of preventative maintenance and cost reduction. This is based on simulated data and costs and does not reflect actual GE90-90B engine operation.
 
 # Limitations
