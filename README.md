@@ -56,7 +56,7 @@ With a Weibull Shape Parameter of 4.41 there is an increasing failure rate which
 | Optimal Replacement Interval | 140.95 cycles |
 | Minimum Expected Cost per Cycle | $83,537.50 |
 ### Optimal Replacement Interval
-![Optimal Replacement Interval](optimal_replacement_time.png)
+![Optimal Replacement Interval](Optimal replacement time estimation.png)
 ### Maintenance Cost Sensitivity
 ![Maintenance Cost Sensitivity](maintenance_cost_sensitivity.png)
 
