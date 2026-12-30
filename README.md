@@ -66,10 +66,7 @@ Observation: It can be seen the Weibull distribution follows the middle portion 
 ![Maintenance Cost Sensitivity](optimal_replacement_interval_CM_cost.png)
 
 Under these assumptions and good as new replacement model, 141 operational cycles is the best time to service the jet engines that yields the lowest cost. When comparing these two results, instead of running the engine to failure strategy, early maintenance reduce the expected cost per cycle by 42.9% shown below.
-
-![Maintenance cost reduction](optimal_replacement_interval_CM_cost.png)
-
-
+![Maintenance cost reduction](Calculation.png)
 
 Final Verdict: The Weibull analysis shows an increase in the failure rate due to engine deterioration. Maintenance optimisation shows how statistical reliability models can assist in the area of preventative maintenance and cost reduction. This is based on simulated data and costs and does not reflect actual GE90-90B engine operation.
 
